@@ -1,5 +1,5 @@
 # fLoc
-Functional localizer experiment for defining category-selective cortical regions developed by the [Stanford Vision & Perception Neuroscience Lab](vpnl.stanford.edu).
+Functional localizer experiment developed by the [Stanford Vision & Perception Neuroscience Lab](vpnl.stanford.edu) to define category-selective cortical regions.
 
 ## Instructions
 
