@@ -143,7 +143,7 @@ Parameter files (**.par**) contain information used to generate the design matri
 After acquiring and preprocessing functional data, a General Linear Model (GLM) is fit to the time course of each voxel to estimate Beta values of response amplitude to each stimulus category (e.g., [Worsley et al., 2002](http://www.ncbi.nlm.nih.gov/pubmed/11771969)). For preprocessing we recommend performing motion correction, detrending, and transforming time series data to percent signal change without spatial smoothing.
 
 ### Regions of Interest
-Category-selective regions are defined by statistically contrasting _Beta _values of categories belonging to a given stimulus domain vs. all other categories in each voxel and thresholding resulting maps (e.g., _t_-value > 4):
+Category-selective regions are defined by statistically contrasting _Beta_ values of categories belonging to a given stimulus domain vs. all other categories in each voxel and thresholding resulting maps (e.g., _t_-value > 4):
 * _**Character-selective regions**_ (blacks)  
     * [word number] > [body limb child adult corridor house car instrument]
     * selective voxels typically clustered around the inferior occipital sulcus (_IOS_) and along the occipitotemporal sulcus (_OTS_)
