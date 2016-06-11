@@ -25,12 +25,12 @@ The localizer uses a miniblock design in which eight stimuli of the same categor
     * Instrument - musical string instruments
 
 ### Task
-The experimenter selects which behvioral task the subject is to perform while executing the experiment. Three options are available:
+The experimenter selects which behavioral task the subject is to perform while executing the experiment. Three options are available:
 * **1-back** - detect back-to-back image repetition
 * **2-back** - detect image repetition with an intervening stimulus
 * **Oddball** - detect replacement of a stimulus with scrambled image
 
-The frequency of task probes (i.e., trials containing an image repetition or oddball) is equated across stimulus categories with no more than one such event per trial. By default subjects are alloted 1 second to respond to a task probe, and responses outside of this time window are counted as false alarms. Behavioral data displayed at the end of each run thus summarize the **hit rate** (percentage of task probes detected within the time limit) and the **false alarm count** (number of responses outside of task-relevant time windows) for the preceding run.
+The frequency of task probes (i.e., trials containing an image repetition or oddball) is equated across stimulus categories with no more than one such event per trial. By default subjects are allowed 1 second to respond to a task probe, and responses outside of this time window are counted as false alarms. Behavioral data displayed at the end of each run thus summarize the **hit rate** (percentage of task probes detected within the time limit) and the **false alarm count** (number of responses outside of task-relevant time windows) for the preceding run.
 
 ***
 
